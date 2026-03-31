@@ -1,0 +1,112 @@
+{
+  "app": {
+    "title": "PDF Electronic Stamp System",
+    "logout": "Logout"
+  },
+  "upload": {
+    "title": "Files & Stamps",
+    "hint": "Click or drag PDF files here",
+    "notPdf": "{{name}} is not a PDF file",
+    "wrongPassword": "Wrong password for {{name}}",
+    "loadFailed": "Failed to load {{name}}",
+    "passwordPrompt": "File {{name}} requires password:"
+  },
+  "stamp": {
+    "select": "Stamp Selection",
+    "loading": "Loading stamp library...",
+    "preview": "Stamp Preview",
+    "addCustom": "Add Custom Stamp"
+  },
+  "mode": {
+    "title": "Stamp Mode",
+    "overlayLabel": "Overlay Mode",
+    "onTop": "Stamp on top of text",
+    "behind": "Stamp behind text",
+    "seamTitle": "Cross-page Seal",
+    "normalTitle": "Normal Stamp",
+    "enableSeam": "Enable Cross-page Seal",
+    "enableNormal": "Enable Normal Stamp",
+    "allPages": "All pages",
+    "single": "Single page",
+    "double": "Double page",
+    "random": "Random",
+    "none": "No stamp",
+    "first": "First page",
+    "last": "Last page",
+    "all": "All pages",
+    "custom": "Custom position",
+    "maxSplit": "Max splits",
+    "position": "Position",
+    "left": "Left",
+    "right": "Right",
+    "rotateEdge": "Rotate edge",
+    "stampMode": "Stamp Mode"
+  },
+  "stampProp": {
+    "title": "Stamp Properties",
+    "size": "Size (mm)",
+    "rotation": "Rotation (degrees)",
+    "opacity": "Opacity (%)"
+  },
+  "action": {
+    "process": "Start Stamping",
+    "uploadFirst": "Please upload PDF files first",
+    "selectStamp": "Please select a stamp image",
+    "addPosition": "In custom mode, click on preview to add stamp positions",
+    "success": "Processing complete, file downloaded",
+    "failed": "Processing failed: {{message}}"
+  },
+  "preview": {
+    "uploadHint": "Please upload a PDF file",
+    "clickToAdd": "Click on preview to set stamp position",
+    "prevPage": "Previous",
+    "nextPage": "Next",
+    "loading": "Loading...",
+    "addedStamp": "Added stamp #{{count}} to page {{page}}",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "customStamp": {
+    "title": "Custom stamps added",
+    "count": "{{count}}",
+    "page": "Page {{page}}",
+    "position": "Position: ({{x}}, {{y}})",
+    "jumpToPage": "Jump to page",
+    "confirmDelete": "Delete this stamp?"
+  },
+  "tips": {
+    "title": "Tips",
+    "tip1": "In custom mode, click on preview to set position",
+    "tip2": "Cross-page seal and custom stamps may conflict",
+    "tip3": "Use PNG with transparent background for best results"
+  },
+  "fileOutput": {
+    "stamped": "_stamped",
+    "zipName": "stamped_files.zip"
+  },
+  "language": {
+    "switch": "中文"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "auth": {
+    "title": "PDF Stamp System",
+    "usernamePlaceholder": "Enter username",
+    "passwordPlaceholder": "Enter password",
+    "loginButton": "Login",
+    "loginFailed": "Invalid username or password"
+  },
+  "stampManager": {
+    "title": "Stamp Manager",
+    "uploadHint": "Click or drag to upload stamp image",
+    "uploadFormat": "PNG/JPG, max 5MB",
+    "uploadSuccess": "Stamp uploaded",
+    "uploadFailed": "Upload failed",
+    "deleteConfirm": "Delete stamp \"{{name}}\"?",
+    "deleteSuccess": "Stamp deleted",
+    "fileTooLarge": "File size must not exceed 5MB",
+    "emptyList": "No stamps, please upload"
+  }
+}

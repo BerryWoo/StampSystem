@@ -1,0 +1,112 @@
+{
+  "app": {
+    "title": "PDF电子盖章系统",
+    "logout": "退出登录"
+  },
+  "upload": {
+    "title": "文件与印章",
+    "hint": "点击或拖拽PDF文件到此区域",
+    "notPdf": "{{name}} 不是PDF文件",
+    "wrongPassword": "文件 {{name}} 密码错误",
+    "loadFailed": "加载文件 {{name}} 失败",
+    "passwordPrompt": "文件 {{name}} 需要密码，请输入密码："
+  },
+  "stamp": {
+    "select": "印章选择",
+    "loading": "正在加载印章库...",
+    "preview": "印章预览",
+    "addCustom": "添加自定义印章"
+  },
+  "mode": {
+    "title": "盖章模式",
+    "overlayLabel": "叠加模式",
+    "onTop": "印章叠加在文字上方",
+    "behind": "印章在文字下方",
+    "seamTitle": "骑缝章",
+    "normalTitle": "普通印章",
+    "enableSeam": "启用骑缝章",
+    "enableNormal": "启用普通印章",
+    "allPages": "所有页骑缝章",
+    "single": "单页骑缝章",
+    "double": "双页骑缝章",
+    "random": "随意骑缝章",
+    "none": "不加印章",
+    "first": "首页加印章",
+    "last": "尾页加印章",
+    "all": "所有页加印章",
+    "custom": "自定义加印章",
+    "maxSplit": "最大分割数",
+    "position": "位置",
+    "left": "左侧",
+    "right": "右侧",
+    "rotateEdge": "旋转切边",
+    "stampMode": "印章模式"
+  },
+  "stampProp": {
+    "title": "印章属性",
+    "size": "印章尺寸 (mm)",
+    "rotation": "旋转角度 (度)",
+    "opacity": "不透明度 (%)"
+  },
+  "action": {
+    "process": "开始盖章",
+    "uploadFirst": "请先上传PDF文件",
+    "selectStamp": "请先上传印章图片",
+    "addPosition": "自定义加印章模式下，请在预览区点击添加印章位置",
+    "success": "处理完成，文件已下载",
+    "failed": "处理失败：{{message}}"
+  },
+  "preview": {
+    "uploadHint": "请上传PDF文件",
+    "clickToAdd": "点击预览区确定印章位置",
+    "prevPage": "上一页",
+    "nextPage": "下一页",
+    "loading": "加载中...",
+    "addedStamp": "已添加第 {{count}} 个印章到第 {{page}} 页",
+    "undo": "撤销",
+    "redo": "重做"
+  },
+  "customStamp": {
+    "title": "已添加的自定义印章",
+    "count": "{{count}}个",
+    "page": "第 {{page}} 页",
+    "position": "位置: ({{x}}, {{y}})",
+    "jumpToPage": "跳转到此页",
+    "confirmDelete": "确定删除这个印章吗？"
+  },
+  "tips": {
+    "title": "注意事项",
+    "tip1": "自定义加印章模式下，请在预览区点击确定位置",
+    "tip2": "骑缝章和自定义加印章同时启用可能产生冲突",
+    "tip3": "建议使用透明背景的PNG格式印章图片"
+  },
+  "fileOutput": {
+    "stamped": "_已盖章",
+    "zipName": "盖章文件.zip"
+  },
+  "language": {
+    "switch": "EN"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色"
+  },
+  "auth": {
+    "title": "PDF 电子盖章系统",
+    "usernamePlaceholder": "请输入用户名",
+    "passwordPlaceholder": "请输入密码",
+    "loginButton": "登录",
+    "loginFailed": "用户名或密码错误"
+  },
+  "stampManager": {
+    "title": "印章管理",
+    "uploadHint": "点击或拖拽上传印章图片",
+    "uploadFormat": "支持 PNG/JPG 格式，不超过 5MB",
+    "uploadSuccess": "印章上传成功",
+    "uploadFailed": "印章上传失败",
+    "deleteConfirm": "确定删除印章「{{name}}」吗？",
+    "deleteSuccess": "印章已删除",
+    "fileTooLarge": "文件大小不能超过 5MB",
+    "emptyList": "暂无印章，请上传"
+  }
+}

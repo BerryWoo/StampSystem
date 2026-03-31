@@ -1,0 +1,72 @@
+.pdf-preview {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-secondary, #fff);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.preview-empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary, #fff);
+  border-radius: 8px;
+}
+
+.preview-toolbar {
+  padding: 12px 16px;
+  background: var(--bg-secondary, #fafafa);
+  border-bottom: 1px solid var(--border-color, #e8e8e8);
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.preview-container {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary, #f5f5f5);
+}
+
+.preview-canvas-container {
+  position: relative;
+  display: inline-block;
+}
+
+.preview-canvas-container canvas {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+.preview-canvas-container canvas:first-child {
+  position: relative;
+  display: block;
+}
+
+.preview-canvas-container canvas:last-child {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.ant-spin-nested-loading {
+  height: 100%;
+}
+
+.ant-spin-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

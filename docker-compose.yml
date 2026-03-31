@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  pdf-stamp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pdf-stamp-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./custom-stamps:/usr/share/nginx/html/stamps:ro
